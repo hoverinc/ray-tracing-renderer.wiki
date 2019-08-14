@@ -1,0 +1,1 @@
+The home for Ray Tracing Renderer's documentation. Please refer to the sidebar for the docs.
