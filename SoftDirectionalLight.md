@@ -4,4 +4,4 @@ Extends [DirectionalLight](https://threejs.org/docs/#api/en/lights/DirectionalLi
 
 ## Properties
 ### .softness : `Float`  
-Controls the softness of shadows cast by the light. A value of 0.0 produces sharp shadows, while a value of 1.0 produces the softest shadows.
+Controls the softness of shadows cast by the light. A value of `0.0` produces sharp shadows, while a value of `1.0` produces the softest shadows.
