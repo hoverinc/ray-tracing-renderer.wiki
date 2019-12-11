@@ -37,9 +37,6 @@ Specifies that the renderer should consume resources and continually render the 
 ### [.dispose](https://threejs.org/docs/#api/en/renderers/WebGLRenderer.dispose) ( ) : `Number`
 Dispose of the current rendering context. This method should be called when the renderer is no longer needed by the application, otherwise garbage collection will fail to free the context's memory usage.
 
-### .getRenderTime ( ) : `Number`  
-Returns the current amount of time consumed, in milliseconds, by `render()`.
-
 ### [.getPixelRatio](https://threejs.org/docs/#api/en/renderers/WebGLRenderer.getPixelRatio) ( ) : `Number`
 
 ### [.getSize](https://threejs.org/docs/#api/en/renderers/WebGLRenderer.getSize) ( target : `Vector2` ) : `Vector2`
@@ -48,9 +45,6 @@ Returns the current amount of time consumed, in milliseconds, by `render()`.
 
 ### .sendToScreen ( ) : `null`  
 To be used when `.renderToScreen` is set to `false`. This method manually copies the currently rendered scene from an internal buffer to the Canvas object.
-
-### .setRenderTime ( time : `Number` ) : `null`  
-Sets the amount of time consumed, in milliseconds, by `render()`. A higher value corresponds to more work being done each frame, resulting in a higher quality image in a shorter amount of time. If this value is set too high, the browser can become unresponsive. The optimal values lies somewhere between `17` and `30`, depending on the browser and hardware. Default is `22`.
 
 ### .getTotalSamplesRendered ( ) : `Number`  
 Returns the total number of samples progressively rendered from the currently held camera angle. This number resets to 0 when the camera moves and the progressive rendering starts over.
