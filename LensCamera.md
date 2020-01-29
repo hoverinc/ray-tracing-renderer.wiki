@@ -1,5 +1,7 @@
 Extends [PerspectiveCamera](https://threejs.org/docs/#api/en/cameras/PerspectiveCamera). This class models a [thin lens](https://en.wikipedia.org/wiki/Thin_lens) to produce a photorealistic depth-of-field effect.
 
+**LensCamera does not work in the latest version!**
+
 ## Constructor
 ### [LensCamera](https://threejs.org/docs/#api/en/cameras/PerspectiveCamera) ( fov : `Number`, aspect: `Number` )
 
