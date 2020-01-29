@@ -21,9 +21,6 @@ Specifies that the renderer needs to be reinitialized. This property should be s
 This function will be called when the next sample has finished rendering. The arguments are:  
 `sample` - The total number of samples progressively rendered.
 
-### .renderToScreen : `Boolean`  
-If set to `false`, the renderer will render the scene to an internal buffer and will not automatically draw on the Canvas object. To manually copy the buffer to the Canvas, use `.sendToScreen()`. Default is `true`.
-
 ### .renderWhenOffFocus : `Boolean`  
 Specifies that the renderer should consume resources and continually render the scene even when the user clicks away from the browser window. When an animation loop uses `requestAnimationFrame`, the loop is only paused when the browser is switched to a different tab. Setting this property to  `false` will also configure the renderer to pause when the user clicks away from the window (even if the tab is still the active browser tab). Default is `true`.
 
@@ -42,9 +39,6 @@ Dispose of the current rendering context. This method should be called when the 
 ### [.getSize](https://threejs.org/docs/#api/en/renderers/WebGLRenderer.getSize) ( target : `Vector2` ) : `Vector2`
 
 ### [.render](https://threejs.org/docs/#api/en/renderers/WebGLRenderer.render) ( scene : `Scene`, camera : `Camera` ) : `null`
-
-### .sendToScreen ( ) : `null`  
-To be used when `.renderToScreen` is set to `false`. This method manually copies the currently rendered scene from an internal buffer to the Canvas object.
 
 ### .getTotalSamplesRendered ( ) : `Number`  
 Returns the total number of samples progressively rendered from the currently held camera angle. This number resets to 0 when the camera moves and the progressive rendering starts over.
