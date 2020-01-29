@@ -5,10 +5,8 @@ We use a comprehensive example scene which tests most features of the renderer. 
 
 ### Setup
 
-* [Download the scene](https://hover-demos.s3.amazonaws.com/ray-tracing-renderer/test-scene.zip).
-* Extract the scene to the root directory of your local repository. The index file for this scene should be located at `./test-scene/index.html`
-* With a terminal at the root directory, run `npm run dev` to start a local server which hosts the scene. This server will automatically build and reflect the latest changes made to the source code.
-* With your browser, navigate to http://localhost:8080/test-scene/. The scene should load. 
+* Run `npm run dev` on your working branch. This will start a local server.
+* With your browser, navigate to http://localhost:8080/scenes/renderer-test/. The scene should load. 
 
 ### Comparing changes
 When changing the code base or implementing new features, you should compare your changes with `master` branch using the test scene in order to catch regressions in your code. You may do this with the following the steps.
@@ -17,7 +15,7 @@ When changing the code base or implementing new features, you should compare you
 * Commit (or `git stash`) the latest changes to your branch.
 * Checkout master branch with `git checkout master`
 * Start the local server with `npm run dev` again.
-* Open a _new_ browser tab and connect to http://localhost:8080/test-scene/
+* Open a _new_ browser tab and connect to http://localhost:8080/scenes/renderer-test/
 * Compare renders of the two tabs back-to-back for visual similarity. Due to the randomized progressive rendering of the renderer, the noise will differ between tabs. For this reason, let each tab render for several seconds until the noise between both renders converges to an appropriate level. Both tabs should appear the same, aside from small variations in noise.
 * Compare the frame rate of both renders. The example scene has a frame rate display at the top left. The frame rate of your working branch should be the same (if not better!) as `master` branch.
 
