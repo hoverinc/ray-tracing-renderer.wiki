@@ -38,6 +38,8 @@ const envMap = new THREE.RGBELoader().load('envmap.hdr'); // load the hdr textur
 const envLight = new THREE.EnvironmentLight(envMap); // create an Environment Light from the hdr texture
 scene.add(envLight);
 ```
+The environment light will also be visible in the background of your scene. To use a solid color for a background instead, set the [scene.background](https://threejs.org/docs/#api/en/scenes/Scene.background) property to a [THREE.Color](https://threejs.org/docs/#api/en/math/Color). Alternatively, `scene.background` can also be set to a separate `EnvironmentLight` to use as a dedicated background.
+
 * For a free source of environment maps, check out [HDRI Haven](https://hdrihaven.com/).
 
 ### Soft Directional Light
@@ -106,6 +108,9 @@ mesh.position.set(0, 5, 0);
 ```
 
 ## Depth of field
+
+**This feature does not work in the latest version!**
+
 To improve realism, you may opt to use a camera model that simulates a camera lens. To do this, use the provided `LensCamera` instead of [PerspectiveCamera](https://threejs.org/docs/#api/en/cameras./PerspectiveCamera). This camera introduces depth of field which increases fidelity of the image.
 ```javascript
 const camera = new THREE.LensCamera();
