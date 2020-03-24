@@ -21,6 +21,8 @@ Specifies that the renderer needs to be reinitialized. This property should be s
 This function will be called when the next sample has finished rendering. The arguments are:  
 `sample` - The total number of samples progressively rendered.
 
+`timeElapsed` - The time elapsed (in ms) between samples.
+
 ### .renderWhenOffFocus : `Boolean`  
 Specifies that the renderer should consume resources and continually render the scene even when the user clicks away from the browser window. When an animation loop uses `requestAnimationFrame`, the loop is only paused when the browser is switched to a different tab. Setting this property to  `false` will also configure the renderer to pause when the user clicks away from the window (even if the tab is still the active browser tab). Default is `true`.
 
