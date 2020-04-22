@@ -1,4 +1,5 @@
 * [User Guide](https://github.com/hoverinc/ray-tracing-renderer/wiki/User-Guide)
+* [Three.js Compatibility](https://github.com/hoverinc/ray-tracing-renderer/wiki/Three.js-Compatibility)
 * [Contributing](https://github.com/hoverinc/ray-tracing-renderer/wiki/Contributing)
 * **API Reference**
     * [RayTracingRenderer](https://github.com/hoverinc/ray-tracing-renderer/wiki/RayTracingRenderer)
