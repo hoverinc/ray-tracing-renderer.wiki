@@ -1,8 +1,11 @@
 The Ray Tracing Renderer is intended to be a drop-in replacement for the WebGLRenderer. But this goal is a work-in-progress and several significant Three.js features have yet to be implemented. This page documents which features are currently supported.
 
-## Supported
+The renderer supports everything listed below that is included in your Three.js [scene](https://threejs.org/docs/#api/en/scenes/Scene)
+
+## Supported scene objects
 * [Object3D](https://threejs.org/docs/#api/en/core/Object3D)
 * [BufferGeometry](https://threejs.org/docs/#api/en/core/BufferGeometry)
+* [PerspectiveCamera](https://threejs.org/docs/#api/en/cameras/PerspectiveCamera)
 * [MeshStandardMaterial](https://threejs.org/docs/#api/en/materials/MeshStandardMaterial)
   * .color
   * .map
@@ -17,9 +20,3 @@ The Ray Tracing Renderer is intended to be a drop-in replacement for the WebGLRe
 * [Ambient Light](https://threejs.org/docs/#api/en/lights/AmbientLight)
 * [new] [SoftDirectionalLight](https://github.com/hoverinc/ray-tracing-renderer/wiki/SoftDirectionalLight)
 * [new] [EnvironmentLight](https://github.com/hoverinc/ray-tracing-renderer/wiki/EnvironmentLight)
-
-## Not Supported
-* [Geometry](https://threejs.org/docs/#api/en/core/Geometry)
-* [Fog](https://threejs.org/docs/#api/en/scenes/Fog)
-* Non-Mesh objects (SkinnedMesh, Sprite, etc.)
-* Non-MeshStandardMaterial materials (ShaderMaterial, MeshPhongMaterial, etc.)
