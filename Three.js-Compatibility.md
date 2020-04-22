@@ -1,6 +1,6 @@
 The Ray Tracing Renderer is intended to be a drop-in replacement for the WebGLRenderer. But this goal is a work-in-progress and several significant Three.js features have yet to be implemented. This page documents which features are currently supported.
 
-The renderer supports everything listed below that is included in your Three.js [scene](https://threejs.org/docs/#api/en/scenes/Scene)
+The renderer supports everything listed below that is included in your Three.js [scene](https://threejs.org/docs/#api/en/scenes/Scene). Everything else is not renderable.
 
 ## Supported scene objects
 * [Object3D](https://threejs.org/docs/#api/en/core/Object3D)
