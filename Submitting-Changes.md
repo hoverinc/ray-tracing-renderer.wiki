@@ -1,7 +1,7 @@
 Here are some guidelines on how to contribute to the library.
 
 ## Example Scene
-We use a comprehensive example scene which tests most features of the renderer. This scene can come in handy to preview changes or additions you've made to the code.
+We use a comprehensive example scene that tests most features of the renderer. This scene can come in handy to preview changes or additions you've made to the code.
 
 ### Setup
 
@@ -23,7 +23,7 @@ Any part of the render, aside from what you're changing, should render the same 
 
 ## Pull Request Guidelines
 * Create a separate branch for each new change or addition.
-* Follow the [the steps](https://github.com/hoverinc/three.js-ray-tracing-renderer-public/wiki/Contributing#comparing-changes) above. Confirm your branch appears visually similar to `master`. 
+* Follow the [the steps](https://github.com/hoverinc/ray-tracing-renderer-public/wiki/Submitting-Changes#comparing-changes) above. Confirm your branch appears visually similar to `master`. 
 * Your branch should also have an equal, or better frame rate, to `master`. If it doesn't, the decrease in performance should be noted.
 * Run unit tests with `npm run test`
 * If possible, include new unit tests with any additions you introduce.
